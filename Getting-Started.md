@@ -36,4 +36,4 @@ And there you go, you now have a Launchpad button mapped to a keyboard press act
 
 If you wish to remove a binding, select the Launchpad button, click in the keystroke mapping text input and press backspace. This will remove the mapping from the button instantly.
 
-Finally if you wish to completely delete all your mappings, L2K keeps it's settings file in your documents folder under the UrsaLabs/L2K/ folder structure in the launchpadkb.ulf file.
+Finally if you wish to completely delete all your mappings, L2K keeps it's settings file in your documents folder under the UrsaLabs\L2K\ folder structure in the launchpadkb.ulf file.
