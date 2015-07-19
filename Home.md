@@ -2,5 +2,5 @@
 
 ## Pages
 
-- (Getting started)[https://github.com/UrsaLabs/L2K/wiki/Getting-Started]
+- [Getting started](https://github.com/UrsaLabs/L2K/wiki/Getting-Started)
 
